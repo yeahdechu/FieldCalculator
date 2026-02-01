@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FieldCalculator</string>
+    <string name="area_label">Área</string>
+    <string name="perimeter_label">Perímetro</string>
+    <string name="points_label">Puntos: %d</string>
+    <string name="tap_to_add_points">Toca el mapa para agregar puntos</string>
+    <string name="need_more_points">Se necesitan al menos 3 puntos</string>
+    <string name="undo">Deshacer</string>
+    <string name="redo">Rehacer</string>
+    <string name="clear_all">Borrar</string>
+    <string name="my_location">Mi ubicación</string>
+    <string name="change_map_type">Tipo de mapa</string>
+    <string name="area_unit">Unidad de área</string>
+    <string name="select_unit">Seleccionar unidad</string>
+    <string name="location_permission_rationale">Se necesita acceso a la ubicación para mostrar su posición en el mapa para una medición precisa del campo.</string>
+    <string name="permission_denied">Permiso de ubicación denegado. Aún puedes tocar el mapa para colocar puntos manualmente.</string>
+</resources>
