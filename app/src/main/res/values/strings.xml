@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FieldCalculator</string>
+
+    <!-- Map screen -->
+    <string name="area_label">Area</string>
+    <string name="perimeter_label">Perimeter</string>
+    <string name="points_label">Points: %d</string>
+    <string name="tap_to_add_points">Tap on map to add points</string>
+    <string name="need_more_points">Need at least 3 points</string>
+
+    <!-- Actions -->
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+    <string name="clear_all">Clear</string>
+    <string name="my_location">My Location</string>
+    <string name="change_map_type">Map Type</string>
+
+    <!-- Units -->
+    <string name="unit_sq_meters">m²</string>
+    <string name="unit_hectares">ha</string>
+    <string name="unit_acres">ac</string>
+    <string name="unit_mu">亩</string>
+    <string name="unit_sq_feet">ft²</string>
+    <string name="unit_meters">m</string>
+    <string name="unit_kilometers">km</string>
+
+    <!-- Settings -->
+    <string name="area_unit">Area Unit</string>
+    <string name="select_unit">Select Unit</string>
+
+    <!-- Permission -->
+    <string name="location_permission_rationale">Location access is needed to show your position on the map for accurate field measurement.</string>
+    <string name="permission_denied">Location permission denied. You can still tap on the map to place points manually.</string>
+</resources>

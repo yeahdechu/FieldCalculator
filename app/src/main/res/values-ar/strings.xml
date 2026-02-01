@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FieldCalculator</string>
+    <string name="area_label">المساحة</string>
+    <string name="perimeter_label">المحيط</string>
+    <string name="points_label">النقاط: %d</string>
+    <string name="tap_to_add_points">اضغط على الخريطة لإضافة نقاط</string>
+    <string name="need_more_points">يجب إضافة 3 نقاط على الأقل</string>
+    <string name="undo">تراجع</string>
+    <string name="redo">إعادة</string>
+    <string name="clear_all">مسح</string>
+    <string name="my_location">موقعي</string>
+    <string name="change_map_type">نوع الخريطة</string>
+    <string name="area_unit">وحدة المساحة</string>
+    <string name="select_unit">اختر الوحدة</string>
+    <string name="location_permission_rationale">يلزم الوصول إلى الموقع لعرض موقعك على الخريطة لقياس الحقل بدقة.</string>
+    <string name="permission_denied">تم رفض إذن الموقع. لا يزال بإمكانك النقر على الخريطة لوضع النقاط يدويًا.</string>
+</resources>

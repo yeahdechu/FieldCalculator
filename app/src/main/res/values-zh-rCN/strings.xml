@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">面积测绘</string>
+    <string name="area_label">面积</string>
+    <string name="perimeter_label">周长</string>
+    <string name="points_label">点位: %d</string>
+    <string name="tap_to_add_points">点击地图添加测量点</string>
+    <string name="need_more_points">至少需要3个点</string>
+    <string name="undo">撤销</string>
+    <string name="redo">重做</string>
+    <string name="clear_all">清除</string>
+    <string name="my_location">我的位置</string>
+    <string name="change_map_type">地图类型</string>
+    <string name="area_unit">面积单位</string>
+    <string name="select_unit">选择单位</string>
+    <string name="location_permission_rationale">需要位置权限来在地图上显示您的位置，以便进行精确的田地测量。</string>
+    <string name="permission_denied">位置权限被拒绝。您仍然可以点击地图手动放置测量点。</string>
+</resources>
